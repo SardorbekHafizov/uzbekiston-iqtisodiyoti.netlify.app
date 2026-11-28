@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>O’zbekiston iqtisodiyoti: oddiy tilda</title>
+<style>
+:root{--navy:#0b2545;--bg:#f4f1ea;--card:#fffdf8;--ink:#14213d;--mute:#5f6b7a;--line:#e2ddd0;--up:#1f7a4d;--gold:#b8891a;--down:#b3372f;--bar:#1f7a4d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--navy:#050d1a;--bg:#0c1624;--card:#13213a;--ink:#e9eef6;--mute:#9fb0c6;--line:#243656;--up:#3ecf8e;--gold:#e5b94a;--down:#ff7a70;--bar:#3ecf8e;color-scheme:dark}}
+:root[data-theme="dark"]{--navy:#050d1a;--bg:#0c1624;--card:#13213a;--ink:#e9eef6;--mute:#9fb0c6;--line:#243656;--up:#3ecf8e;--gold:#e5b94a;--down:#ff7a70;--bar:#3ecf8e;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--navy);color:#fff;padding:26px 16px 22px;border-bottom:4px solid var(--gold)}
+header>div,main{max-width:920px;margin:0 auto}
+h1{font:700 1.7rem Georgia,"Times New Roman",serif;margin:0 0 4px}
+header p{margin:0;color:#c5d0e0}
+.tick{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-top:16px}
+.tick div{border-left:3px solid var(--gold);padding-left:10px}
+.tick b{display:block;font:700 1.4rem Georgia,serif;color:#fff}
+.tick span{font-size:.8rem;color:#c5d0e0}
+main{padding:20px 16px 48px}
+h2.s{font:700 1.2rem Georgia,serif;margin:28px 0 10px;padding-bottom:4px;border-bottom:2px solid var(--gold)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:6px;padding:14px 16px}
+.card h3{font-size:.95rem;margin:0;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.big{font:700 2rem Georgia,serif;color:var(--up)}
+.small{color:var(--mute);font-size:.85rem}
+.row{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:.86rem}
+.row .l{width:92px;flex:none;color:var(--mute)}
+.row .t{flex:1;background:var(--line);height:16px}
+.row .b{display:block;height:100%;background:var(--bar)}
+.row.tg .b{background:var(--gold)}
+.row .v{width:54px;text-align:right;font-weight:600}
+details{margin-top:8px;font-size:.9rem}
+summary{cursor:pointer;color:var(--up);font-weight:600}
+.wide{grid-column:1/-1}
+.scroll{overflow-x:auto}
+svg text{fill:var(--mute);font:11px system-ui,sans-serif}
+table{border-collapse:collapse;width:100%;font-size:.85rem;min-width:520px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--navy);color:#fff;font-weight:600}
+.note{background:var(--card);border-left:4px solid var(--gold);padding:10px 14px;font-size:.88rem;color:var(--mute)}
+button{background:var(--navy);color:#fff;border:0;border-radius:4px;padding:8px 14px;font:inherit;cursor:pointer}
+footer{margin-top:28px;color:var(--mute);font-size:.85rem}
+</style>
+</head>
+<body>
+<header><div>
+<h1>O’zbekiston iqtisodiyoti: oddiy tilda</h1>
+<p>GDP, inflyatsiya, ishsizlik va pul o’tkazmalari — rasmiy manbalar asosida, har bir ko’rsatkich izohi bilan</p>
+<div class="tick">
+<div><b>+7.7%</b><span>Real GDP, 2025</span></div>
+<div><b>7.2%</b><span>Inflyatsiya, 2026 yanvar</span></div>
+<div><b>4.8%</b><span>Ishsizlik, 2025</span></div>
+<div><b>$18.9 mlrd</b><span>Pul o’tkazmalari, 2025</span></div>
+</div></div></header>
+<main>
+<h2 class="s">1. Iqtisodiy o’sish (2018–2025)</h2>
+<div class="card wide"><h3>Real GDP o’sishi, yillik, %</h3>
+<div class="scroll"><svg id="ln" viewBox="0 0 640 230" width="100%" role="img" aria-label="GDP o’sishi chizmasi"></svg></div>
+<details open><summary>Oddiy tilda</summary><p>GDP — yil davomida ishlab chiqarilgan tovar va xizmatlar qiymati; “real” degani narx o’sishi chiqarib tashlangan. 2020-yilda pandemiya o’sishni 2.0% gacha tushirdi, 2021-yilda esa 7.4% ga qaytdi. 2025-yilda IMF o’sishni iste’mol va investitsiyalar bilan bog’laydi.</p></details></div>
+
+<h2 class="s">2. Narxlar, bandlik va kambag’allik</h2>
+<div class="grid" id="g"></div>
+
+<h2 class="s">3. Pul o’tkazmalari (remittance)</h2>
+<div class="grid" id="r"></div>
+
+<h2 class="s">4. Ma’lumotlar jadvali va manbalar</h2>
+<div class="scroll card"><table id="tb"><tr><th>Ko’rsatkich</th><th>Davr</th><th>Qiymat</th><th>Manba</th></tr></table></div>
+<p class="note"><b>Metodologiya va cheklovlar.</b> Raqamlar ochiq manbalardan qo’lda yig’ilgan. Manbalar farq qilishi mumkin: 2025-yil o’sishi 7.4–7.7%, ishsizlik esa ta’rifga qarab 4.8–4.9% (hatto 2023-yil uchun Jahon banki 8.1%, Mehnat vazirligi boshqa raqam keltiradi). Inflyatsiya qatori aralash: 2018–2021 — o’rtacha yillik (EBRD), 2025–2026 — oy yoki yil oxiri ko’rsatkichi, shuning uchun to’g’ridan-to’g’ri solishtirilmaydi. Pul o’tkazmalarining 2024-yil qiymati Markaziy bank ($14.8 mlrd) va Jahon banki ($16.6 mlrd) hisobida har xil. Ma’lumot 2026-yil 28-noyabr holatiga.</p>
+<p><button id="sh">Sahifa havolasini nusxalash</button> <span class="small" id="msg"></span></p>
+</main>
+<script>
+var gdp=[["2018",5.5],["2019",6.0],["2020",2.0],["2021",7.4],["2022",5.7],["2023",6.0],["2024",6.7],["2025",7.7]];
+(function(){var s=document.getElementById("ln"),W=640,H=230,p=36,mx=9,pts=[],h='';
+for(var i=0;i<=3;i++){var v=i*3,y=H-p-(v/mx)*(H-2*p);h+='<line x1="'+p+'" x2="'+(W-10)+'" y1="'+y+'" y2="'+y+'" stroke="currentColor" opacity=".15"/><text x="6" y="'+(y+4)+'">'+v+'%</text>'}
+gdp.forEach(function(d,i){var x=p+i*(W-p-20)/(gdp.length-1),y=H-p-(d[1]/mx)*(H-2*p);pts.push(x+","+y);d.x=x;d.y=y});
+h+='<polyline fill="none" stroke="var(--up)" stroke-width="3" points="'+pts.join(" ")+'"/>';
+gdp.forEach(function(d){h+='<circle cx="'+d.x+'" cy="'+d.y+'" r="4" fill="'+(d[0]=="2020"?"var(--down)":"var(--up)")+'"/><text x="'+(d.x-12)+'" y="'+(d.y-10)+'" style="font-weight:700">'+d[1]+'</text><text x="'+(d.x-12)+'" y="'+(H-12)+'">'+d[0]+'</text>'});
+s.innerHTML=h})();
+function card(d){var max=Math.max.apply(null,d.rows.map(function(r){return r[1]}))*1.1;
+var rows=d.rows.map(function(r){return '<div class="row'+(r[2]?' tg':'')+'"><span class="l">'+r[0]+'</span><span class="t"><span class="b" style="width:'+(r[1]/max*100)+'%"></span></span><span class="v">'+r[1]+d.u+'</span></div>'}).join("");
+return '<div class="card'+(d.wide?' wide':'')+'"><h3>'+d.t+'</h3><div class="big">'+d.big+'</div><div class="small">'+d.sub+'</div>'+rows+'<details><summary>Oddiy tilda</summary><p>'+d.why+'</p></details></div>'}
+var A=[
+{t:"Inflyatsiya",big:"7.2%",sub:"2026 yanvar, yillik",u:"%",rows:[["2018 (o’rt.)",17.5],["2019 (o’rt.)",14.5],["2020 (o’rt.)",12.9],["2021 (o’rt.)",10.8],["2025 mart",10.3],["2025 dekabr",7.3],["2026 yanvar",7.2],["Maqsad",5,1]],why:"Inflyatsiya — narxlar umumiy darajasining oshishi. Markaziy bank 2025-yil martida 10.3% ga chiqqach stavkani 14% ga ko’tardi; maqsad — 5%."},
+{t:"Ishsizlik",big:"4.8%",sub:"2025 (IMF)",u:"%",rows:[["2020",10.5],["2024",5.5],["2025",4.8]],why:"Ishsizlik — ish qidirib topa olmayotganlar ulushi. IMF ma’lumotiga ko’ra 2025-yilda 0.7 punktga kamaygan."},
+{t:"Qashshoqlik",big:"5.8%",sub:"2025, milliy chegara",u:"%",rows:[["2024",8.9],["2025",5.8]],why:"Jahon banki: o’sish kambag’allarga ko’proq foyda keltirgan."},
+{t:"Nominal GDP",big:"$101.5 mlrd",sub:"2023, joriy narxlarda",u:"",rows:[["2019",67.4],["2020",66.4],["2021",77.3],["2022",90.1],["2023",101.5]],why:"Nominal GDP — dollar qiymatida, joriy narxlarda. Real GDP dan farqi: unga narx va kurs o’zgarishi ham ta’sir qiladi (mlrd $)."}];
+var R=[
+{t:"Yillik oqim",big:"$18.9 mlrd",sub:"2025 (Markaziy bank), 2024 ga nisbatan +27%",u:"",wide:1,rows:[["2024",14.8],["2025",18.9]],why:"2024-yilda o’tkazmalar GDP ning taxminan 14% ini tashkil etgan. Statistika qo’mitasiga ko’ra, ularning uy xo’jaliklari daromadidagi ulushi 16.5% dan 21% ga oshgan. Bu iqtisodiyotni qo’llab-quvvatlaydi, lekin xorijiy ish bozoriga bog’liqlikni ham oshiradi (mlrd $)."},
+{t:"Rossiya ulushi",big:"72.4%",sub:"2026 I chorak",u:"%",rows:[["2025 I ch.",77.6],["2026 I ch.",72.4]],why:"Rossiya ulushi sekin kamaymoqda, lekin hali ham katta: bitta davlatga bog’liqlik asosiy xavf omillaridan biri."},
+{t:"Kanallar",big:"46%",sub:"P2P karta ulushi, 2025",u:"%",rows:[["Tizimlar",52],["P2P karta",46],["Bank",2]],why:"Kartadan-kartaga o’tkazmalar tez o’sib, bank o’tkazmalarini deyarli siqib chiqargan."}];
+document.getElementById("g").innerHTML=A.map(card).join("");
+document.getElementById("r").innerHTML=R.map(card).join("");
+var T=[["Real GDP o’sishi","2018–2023","5.5 / 6.0 / 2.0 / 7.4 / 5.7 / 6.0%","Milliy statistika qo’mitasi (stat.uz)"],["Real GDP o’sishi","2024 / 2025","6.7% / 7.7%","Jahon banki"],["GDP, 2026 I chorak","y/y","8.7%","IMF"],["Inflyatsiya","2018–2021","17.5 / 14.5 / 12.9 / 10.8%","EBRD"],["Inflyatsiya","2025 mart → 2026 yanvar","10.3 → 7.3 → 7.2%","Jahon banki"],["Ishsizlik","2025","4.8%","IMF Article IV, 2026"],["Qashshoqlik","2024 → 2025","8.9 → 5.8%","Jahon banki MPO, 2026"],["Pul o’tkazmalari","2024 / 2025","$14.8 / 18.9 mlrd","Markaziy bank"],["Rossiya ulushi","2025 I ch. / 2026 I ch.","77.6% / 72.4%","Markaziy bank"],["Nominal GDP","2019–2023","67.4 / 66.4 / 77.3 / 90.1 / 101.5 mlrd $","FocusEconomics"]];
+document.getElementById("tb").innerHTML+=T.map(function(r){return "<tr><td>"+r.join("</td><td>")+"</td></tr>"}).join("");
+document.getElementById("sh").onclick=function(){var m=document.getElementById("msg");try{navigator.clipboard.writeText(location.href).then(function(){m.textContent="Nusxalandi"},function(){m.textContent="Manzil satridan nusxalang"})}catch(e){m.textContent="Manzil satridan nusxalang"}};
+</script>
+</body>
+</html>
